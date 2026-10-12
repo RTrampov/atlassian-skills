@@ -16,6 +16,8 @@ uv tool install --editable .   # installs atls to ~/.local/bin, editable — sou
 atls --help
 ```
 
+Update steps, rollback and the upstream sync constraints are in [docs/local-install.md](docs/local-install.md).
+
 ### Configuration
 
 Create `~/.config/atlassian-skills/config.toml`:
