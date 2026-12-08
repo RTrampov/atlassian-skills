@@ -97,4 +97,5 @@ REPO=/home/redzhep/projects/atlassian-skills
 
 ## Update log
 
+- 2026-12-08: upstream v0.4.4 (`bfd543e`) plus seven fork commits, `a738f31` through `71b19a1`. Local `main` fast-forwarded to `v0.4.4`. Checks passed (2512 passed, 29 skipped, 1 xfailed). CLI reinstalled from the checkout (`cfxmark 0.6.1`, `truststore 0.10.5`). Skill updated to 0.4.4 in skillshare, Copilot copy synced. `atls doctor` showed v0.4.4 for both skills, and the three read-only live checks exited 0.
 - 2026-10-12: upstream v0.4.3 (`4faf3fa`) plus six fork commits, `95d33c2` through `8c4a916`. Pushed to `origin/extend` with a forced update from `74e6d15` (the v0.2.8.1 fork build). CLI reinstalled from the checkout. Skill updated to 0.4.3 in skillshare, Copilot copy synced. `atls doctor` showed v0.4.3 for both skills, and the three read-only live checks exited 0.
